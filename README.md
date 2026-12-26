@@ -10,7 +10,7 @@ Frontend Developer with 2+ years of experience building responsive user interfac
 
 ### Social Links 📲
 
-<a href='https://mitesh-adelkar.netlify.app/' target="_blank"><img alt='peerlist' src='https://img.shields.io/badge/Portfolio-100000?style=for-the-badge&logo=peerlist&logoColor=329e35&labelColor=FFFFFF&color=FFFFFF'/></a>
+<a href='https://mitesh-adelkar.vercel.app/' target="_blank"><img alt='peerlist' src='https://img.shields.io/badge/Portfolio-100000?style=for-the-badge&logo=peerlist&logoColor=329e35&labelColor=FFFFFF&color=FFFFFF'/></a>
 &nbsp;
 <a href='https://www.linkedin.com/in/mitesh23/' target="_blank"><img alt='linkedin' src='https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=inspire&logoColor=white'/></a>
 &nbsp;
@@ -20,7 +20,7 @@ Frontend Developer with 2+ years of experience building responsive user interfac
 
 ### My Projects ⚒️
 
-#### 👨🏻 My Portfolio Website [(Visit Portfolio)](https://mitesh-adelkar.netlify.app/)
+#### 👨🏻 My Portfolio Website [(Visit Portfolio)](https://mitesh-adelkar.vercel.app/)
 ![Mitesh Adelkar Portfolio](https://github.com/Mcraze/Mcraze/assets/84672998/a8a273c5-946c-4e9e-822b-7023e3c73f99)
 
 #### 📚 Educational Website [(Check Demo)](https://careerboosted.netlify.app/)
